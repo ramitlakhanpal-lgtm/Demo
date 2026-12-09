@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <style>
+        .head{
+            display:flex;
+            width:100%;
+            height:100px;
+            background-color: rgb(9, 9, 90);
+            color:white;
+            padding-left: 35px;
+            padding-top:15px;
+            justify-content: space-between;
+            align-items: center;
+            padding-right: 35px;
+            position: sticky;
+            top:0;
+            z-index:1000;
+        }
+        a{
+            text-decoration: none;
+            color:white;
+        }
+        .nav-links{
+            display:flex;
+            gap:25px;
+        }  
+        .container{
+            display:flex;
+            align-items: center;
+            gap:50px;
+            padding:80px 50px;
+        }      
+       .para h1{
+        margin-bottom: 15px;
+       }
+       .para p{
+        font-size: 20px;
+        font-family:Arial, Helvetica, sans-serif;
+       }
+       #heading{
+        text-align: center;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+       }
+       .facts{
+        display:flex;
+        gap:20px;
+        justify-content: center;
+        justify-content: space-evenly;
+       }
+       .meet{
+        height:300px;
+        width:500px;
+        background-color: rgb(244, 238, 238);
+        display:flex;
+        display: inline;
+        justify-content: center;
+        align-items:center;
+        
+       }
+       .our{
+        height:300px;
+        width:500px;
+        background-color: rgb(244, 238, 238);
+        display:flex;
+        display: inline;
+        justify-content: center;
+        align-items:center;
+       }
+       .faculty{
+        height:300px;
+        width:500px;
+        background-color: rgb(244, 238, 238);
+        display:flex;
+        display: inline;
+        justify-content: center;
+        align-items:center;
+       }
+       .p1{
+        height:100px;
+        width:100px;
+        border-radius: 50%;
+        background-color: black;
+        background-image: url("teacher.avif");
+        background-size: cover;
+        border:5px;
+       }
+       .p2{
+        height:100px;
+        width:100px;
+        border-radius: 50%;
+        background-color: black;
+        background-image: url("teacher.avif");
+        background-size: cover;
+       }
+       .p3{
+        height:100px;
+        width:100px;
+        border-radius: 50%;
+        background-color: black;
+        background-image: url("teacher.avif");
+        background-size: cover;
+       }
+       .meet p{
+        font-weight: bold;
+       }
+       .our p{
+        font-weight: bold;
+       }
+       .faculty{
+        font-weight: bold;
+       }
+       #pop{
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+       }
+       .or{
+        height:160px;
+        width:250px;
+        background-color:rgb(244, 238, 238) ;
+       }
+       .popular{
+        height:160px;
+        width:250px;
+        background-color:rgb(244, 238, 238) ;
+       }
+       .courses{
+        height:160px;
+        width:250px;
+        background-color:rgb(244, 238, 238) ;
+       }
+       .best{
+        height:160px;
+        width:250px;
+        background-color:rgb(244, 238, 238) ;
+       }
+       .cont{
+        display:flex;
+        gap:25px;
+        justify-content:space-evenly;
+       }
+       .stream{
+        font-weight: bold;
+       }
+       .or{
+        text-align: center;
+        display:flex;     
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+       }
+        .popular{
+        text-align: center;
+        display:flex;     
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+       }
+        .courses{
+        text-align: center;
+        display:flex;     
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+       }
+        .best{
+        text-align: center;
+        display:flex;     
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+       }
+       .a{
+        font-weight: bold;
+       }
+       .b{
+        font-weight: bold;
+       }
+       .c{
+        font-weight: bold;
+       }
+       .heads{
+        font-family:Arial, Helvetica, sans-serif
+       }
+       .event{
+        display:flex;
+        gap:25px;
+        justify-content: space-evenly;
+       }
+       .upcoming{
+        height:300px;
+        width:500px;
+        background-color:rgb(244, 238, 238) ;
+        font-family: Arial, Helvetica, sans-serif;
+       }
+       .events{
+        height:300px;
+        width:500px;
+        background-color: rgb(244, 238, 238);
+        font-family: Arial, Helvetica, sans-serif;
+       }
+       .z{
+        height:300px;
+        width:500px;
+        background-color: rgb(244, 238, 238);
+        font-family:Arial, Helvetica, sans-serif;
+       }
+       .p{
+        font-weight:bold;
+        font-size:25px;
+       }
+       .q{
+        font-weight:bold;
+        font-size:25px;
+       }
+       .r{
+        font-weight:bold;
+        font-size:25px;
+       }
+      .last{
+        height:250px;
+        width:100%;
+        background-color:rgb(244, 238, 238) ;
+      }
+    .last{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+    .end{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .banner{
+        height:100px;
+        width:100%;
+        background-color: rgb(9, 9, 90);
+        color:white;
+    }
+    .ends{
+        display:flex;
+        justify-content: space-between;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+        
+    </style>
+</head>
+<body>
+    <div class="head">
+        <h1>ABC College</h1>
+        <div class="nav-links">
+    <a href="">Home</a>
+    <a href="">About</a>
+    <a href="">Courses</a>
+    <a href="">faculty</a>
+    <a href="">Events</a>
+    <a href="">Contact</a>
+    </div>
+    </div>
+    <div class="container">
+    <div class="students">
+        <img src="project.avif" alt="College students"  height="500"width="600">
+    </div>
+    <div class="para">
+        <p>
+            <h1>About Our College</h1>
+            <p>ABC College provides quality education and practical learning opportunities to students.Our aim is to prepare students for succesful careers. </p>
+            <p>We offer experienced faculty modern facilities and various academic programs.</p>
+    </div>
+    </div>
+    <h1 id="heading">Meet Our Faculty</h1>
+    <div class="facts">
+    <div class="meet">
+        <div class="p1"></div>
+        <p>Rahul Sharma</p>
+        <p>Computer science</p>
+    </div>
+    <div class="our">
+        <div class="p2"></div>
+        <p>Priya Verma</p>
+        <p>Mathematics</p>
+
+    </div>
+    <div class="faculty">
+        <div class="p3"></div>
+        <p>Aman Gupta</p>
+        <p>Management</p>
+    </div>
+    </div>
+    <h1 id="pop">Our Popular Courses</h1>
+    <div class="cont">
+    <div class="or">
+        <p class="stream">BCA</p>
+        <p> Bachelor of Computer Application</p>
+    </div>
+    <div class="popular">
+        <p class="a">MCA</p>
+        <p>Masters of Computer Applications</p>
+    </div>
+    <div class="courses">
+        <p class="b">BBA</p>
+        <p>Bachelor of Business Administration</p>
+    </div>
+    <div class="best"> 
+        <p class="c">MBA</p>
+        <p>Master of Business Administration</p>
+    </div>
+    </div>
+    <h1 class="heads">Upcoming Events</h1>
+    <div class="event">
+        <div class="upcoming">
+        <p class="p">Tech fest</p>
+        <p>Join us for a technology and innovation event.</p>
+        </div>
+        <div class="events">
+            <p class="q">Annual Function</p>
+            <p>Celebrate talent culture and achievements.</p>
+        </div>
+        <div class="z">
+            <p class="r">Sports Day</p>
+            <p>Participate in exciting sports competitions.</p>
+        </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <div class="last"> 
+        <div class ="end">
+           <h1>Contact Us</h1> 
+           <p>Email:info@abccollege.com</p>
+           <p>Phone:+91 98765 43210</p>
+        </div>
+    </div>
+    <br>
+    <div class="banner">
+        <div class="ends">
+        <p>&copy; 2026 ABC College. All Rights Reserved</p>
+        <p>Email:info@abccollege.com</p>
+        </div>
+    </div>
+</body>
+</html>
